@@ -1,0 +1,31 @@
+# Audio and video (copyrighted source material and rendered exports)
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.flac
+*.aac
+*.ogg
+*.wma
+
+# Models and weights (download locally, never commit)
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.ckpt
+*.safetensors
+*.oudep
+*.pkl
+
+# Synthesizer project binaries and caches
+*.svip3
+*.myp
+__pycache__/
+*.pyc
+.venv/
+venv*/
+build/
+project/
+third_party/
+.pytest_cache/

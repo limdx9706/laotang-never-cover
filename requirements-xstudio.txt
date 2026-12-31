@@ -1,0 +1,8 @@
+# Dedicated Windows venv for xstudio-mcp (Python 3.11 tested).
+# Install the pinned xstudio-mcp repo first (see docs/tools_and_models.md):
+#   pip install "git+https://github.com/XiuyuanD/xstudio-mcp.git@123c1804c13307abda5f450fd062df058ee0244c"
+pywinauto==0.6.9
+protobuf>=5.0
+comtypes>=1.4
+mcp>=2.0
+Pillow>=10.0

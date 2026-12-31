@@ -1,0 +1,16 @@
+{
+  "project_dir": "./project",
+  "rvc_dir": "D:/AI/apps/RVC",
+  "rmvpe_model": "D:/AI/apps/RVC/assets/rmvpe/rmvpe.pt",
+  "uvr5_model": "D:/AI/apps/RVC/assets/uvr5_weights/HP2_all_vocals.pth",
+  "vocal2midi_dir": "./third_party/Vocal2Midi",
+  "tifa_dir": "./third_party/TIFA",
+  "tifa_checkpoint": "./third_party/tifa_weights/TIFA-1.0/model.pt",
+  "xstudio_mcp_dir": "./third_party/xstudio-mcp",
+  "xstudio_exe": "C:/Program Files/NetEase Cloud Music XStudio/NetEase Cloud Music XStudio.exe",
+  "praat_exe": "D:/tools/praat/Praat.exe",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "font_name": "Microsoft YaHei",
+  "singer": "崔璨"
+}

@@ -1,0 +1,77 @@
+{
+  "description": "Local pitch refinements aligned to the reference vocal. Target times are absolute song seconds.",
+  "mix_gain_db": 5.68358978028966,
+  "segments": [
+    {
+      "name": "seg1_line21_huoxu",
+      "lyric_label": "L21 huo-xu low onset",
+      "block_start": 123.20,
+      "block_end": 123.95,
+      "shift_start": 123.286,
+      "shift_end": 123.883,
+      "mode": "half",
+      "crossfade_in": [123.255, 123.282],
+      "crossfade_out": [123.90, 123.925]
+    },
+    {
+      "name": "seg2_line25_ying",
+      "lyric_label": "L25 ying low onset",
+      "block_start": 137.10,
+      "block_end": 138.00,
+      "shift_start": 137.315,
+      "shift_end": 137.705,
+      "mode": "half",
+      "crossfade_in": [137.275, 137.305],
+      "crossfade_out": [137.69, 137.715]
+    },
+    {
+      "name": "seg3_line38_huo",
+      "lyric_label": "L38 huo low onset",
+      "block_start": 239.20,
+      "block_end": 240.00,
+      "shift_start": 239.315,
+      "shift_end": 239.66,
+      "mode": "half",
+      "crossfade_in": [239.285, 239.31],
+      "crossfade_out": [239.665, 239.74]
+    },
+    {
+      "name": "seg4_line42_ying",
+      "lyric_label": "L42 ying low onset",
+      "block_start": 253.05,
+      "block_end": 253.90,
+      "shift_start": 253.365,
+      "shift_end": 253.72,
+      "mode": "half",
+      "crossfade_in": [253.33, 253.358],
+      "crossfade_out": [253.72, 253.745]
+    },
+    {
+      "name": "seg5_line49_leadin",
+      "lyric_label": "L49 ying lead-in",
+      "block_start": 281.10,
+      "block_end": 281.70,
+      "shift_start": 281.375,
+      "shift_end": 281.478,
+      "mode": "orig",
+      "crossfade_in": [281.345, 281.368],
+      "crossfade_out": [281.48, 281.488]
+    }
+  ],
+  "mix_splices": [
+    [123.05, 123.25, 124.40, 124.65],
+    [137.05, 137.25, 137.82, 137.95],
+    [239.05, 239.25, 239.72, 239.85],
+    [253.05, 253.25, 253.80, 254.00],
+    [281.05, 281.25, 281.52, 281.65]
+  ],
+  "reference_checkpoints": [
+    {"label": "L21 huo", "window": [123.29, 123.62], "ref_midi": 54.89, "before_midi": 66.83, "after_midi": 54.90, "before_cents": 1194, "after_cents": 2},
+    {"label": "L21 xu low", "window": [123.75, 123.88], "ref_midi": 55.13, "before_midi": 67.12, "after_midi": 55.07, "before_cents": 1199, "after_cents": -6},
+    {"label": "L21 xu high (kept)", "window": [123.89, 123.95], "ref_midi": 67.54, "before_midi": 67.35, "after_midi": 67.25, "before_cents": -20, "after_cents": -29},
+    {"label": "L25 ying", "window": [137.32, 137.67], "ref_midi": 54.48, "before_midi": 66.43, "after_midi": 54.42, "before_cents": 1195, "after_cents": -6},
+    {"label": "L38 huo", "window": [239.33, 239.65], "ref_midi": 55.69, "before_midi": 67.43, "after_midi": 55.50, "before_cents": 1173, "after_cents": -19},
+    {"label": "L42 ying", "window": [253.37, 253.68], "ref_midi": 55.31, "before_midi": 67.13, "after_midi": 55.13, "before_cents": 1182, "after_cents": -18},
+    {"label": "L49 ying lead-in", "window": [281.38, 281.48], "ref_midi": 54.72, "before_midi": 64.82, "after_midi": 54.68, "before_cents": 1010, "after_cents": -3}
+  ]
+}
