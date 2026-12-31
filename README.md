@@ -151,19 +151,17 @@ laotang-never-cover/
 | `09_refine_local_pitch.py` 局部修音与重混 | 修音干声 WAV 与最终采用修音干声**逐字节一致**；最终修音混音 WAV 与交付混音**逐字节一致**（非拼接窗口混音差值 0.0，第 30 句干声差值 0.0） |
 | `10_make_subtitle_video.py` 渲染字幕视频 | 输出 H.264 视频流 MD5 与交付字幕视频**完全相同**（`4643d6c8fd4f11bfee6e45b48c7e4711`），视频流时长 388.800s、容器总时长 388.821s |
 
-## 8. 发布到 GitHub
+## 8. 获取、 Fork 与再发布
 
-仓库目录已按标准 Git 仓库组织，`.gitignore` 和测试脚本会阻止模型文件和音视频文件被误提交。推送到你自己的 GitHub 账号时：
+仓库公开地址：`https://github.com/limdx9706/laotang-never-cover`
 
 ```bash
-git init
-git add .
-git status          # 确认列表中只有脚本、文档、CSV/JSON/SRT 和 reference_data/*.npy
+git clone https://github.com/limdx9706/laotang-never-cover.git
+cd laotang-never-cover
+python -m pip install numpy==1.26.4 scipy soundfile mido
 python tests/test_reproduction.py
-git commit -m "Add complete song production pipeline and reproduction data"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git push -u origin main
 ```
+
+如果你想把修改后的版本发布到自己的 GitHub 账号，直接 `Fork` 或在本地新建仓库后改 `origin` 推送即可。`.gitignore` 和 `tests/test_reproduction.py` 会阻止模型文件和音视频文件被误提交；推送前可以用 `git status` 再次确认待提交内容只有脚本、文档和参考数值/文本数据。
 
 如果 fork 或二次分发，请继续遵守 `NOTICE.md` 的版权与 AI 标识说明：不要把原曲音频、分离出的原曲人声/伴奏或模型权重强行加入 Git 历史。

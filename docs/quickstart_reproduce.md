@@ -29,7 +29,7 @@ $WorkRoot = "D:\song_build"
 New-Item -ItemType Directory -Force -Path "$WorkRoot\third_party" | Out-Null
 Set-Location $WorkRoot
 
-git clone https://github.com/<你的用户名>/laotang-never-cover.git
+git clone https://github.com/limdx9706/laotang-never-cover.git
 $RepoDir = "$WorkRoot\laotang-never-cover"
 Set-Location $RepoDir
 
